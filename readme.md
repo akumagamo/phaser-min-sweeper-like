@@ -52,3 +52,5 @@ this Document, like to repo: https://github.com/akumagamo/phaser-min-sweeper-lik
     +-- index.html       // DemoPage
     +-- plain_tiles.svg  // Asset for game (made with Inkscape)
     +-- readme.md        // (this document)
+
+// Document update 2026-12-02
